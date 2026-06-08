@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yuva Intern - Interactive Webpage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">Welcome to Yuva Intern</div>
+    <button id="menuToggle" class="menu-btn" aria-label="Toggle navigation menu">☰</button>
+    <nav role="navigation" aria-label="Main Navigation">
+      <ul id="navMenu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#internship">Internship</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    
+    <section id="home" class="hero">
+      <h1 class="fade-text">Welcome to Yuva Intern Website</h1>
+      <p>YuvaIntern is an Indian platform offering virtual internships for students and young professionals.</p>
+      <button id="learnMoreBtn">Learn More</button>
+      <img src="https://www.treemultisoft.com/wp-content/uploads/2024/06/Boost-Your-Skills-with-a-Top-Web-Designing-Internship-Company.jpeg">
+       
+
+    </section>
+
+    
+    <section id="about">
+      <h2>About Yuva Intern</h2>
+      <p id="aboutText" class="collapsed">
+        Yuva Intern is India’s first job simulation internship platform, bridging the gap between theory and real-world jobs. By partnering with NSDC and industry experts, we provide hands-on experiences that let students and professionals explore career roles in marketing, finance, technology, HR, and more.  
+        <span class="more-text">
+          Our simulations are aligned with actual job descriptions. Completing an internship earns you industry-recognized certification endorsed by NSDC and Yuva Intern. Led by Prabhjyot Kaur Juneja, our mission is to help you gain practical skills, insights, and confidence to pursue your career.
+        </span>
+      </p>
+      <button id="toggleAboutBtn" aria-expanded="false" aria-controls="aboutText">Read More</button>
+    </section>
+
+    
+    <section id="internship" class="grid">
+      <h2>Internship Opportunities</h2>
+      <div class="card">
+        <h3>Internship 1</h3>
+        <div class="info">
+          
+           <ol>
+            <li>java script</li>
+            <li>Html CSS</li>
+            <li>Recuriment:Frontend Development</li>
+           </ol>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Internship 2</h3>
+        <div class="info">
+          
+          <ol>
+            <li>java script</li>
+            <li>Html CSS</li>
+            <li>Recuriment:Frontend Development</li>
+           </ol>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Internship 3</h3>
+        <div class="info">
+          <p>This project demonstrates grid and flex layouts in responsive design.</p>
+          <ul>
+            <li>Java Development</li>
+            <li>Duration: 3 months</li>
+            <li>Unpaid</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Yuva Intern. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

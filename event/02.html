@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: #414; color: aliceblue;">
+    <h1>Chai Aur Code</h1>
+    <button id="Stop">Stop</button>
+</body>
+<script>
+    const sayharsh= function() {//only one time execute
+        console.log("harsh");
+        
+    }
+    const changeText1=function(){ 
+    document.querySelector('h1').innerHTML
+    ="best JavaScript Series"
+    }
+    const changeMe=setTimeout(changeText1 ,2000);
+    document.querySelector('#Stop').addEventListener('click',function() {
+        clearTimeout(changeMe)
+        console.log("STOPPED");
+        
+    })
+</script>
+</html>
